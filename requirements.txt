@@ -1,5 +1,6 @@
 # Core: for resolving FuckingFast direct links (lsnrs/fuckingfast_bypass)
 playwright>=1.40.0
+aria2p>=1.36.0
 
 # For extracting FuckingFast page links from FitGirl pages (fitgirl-ddl-ng)
 typer>=0.9.0
